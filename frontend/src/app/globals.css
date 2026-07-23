@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FF3B2D;
+  --color-primary-dark: #E62E21;
+  --color-secondary: #0D1317;
+  --color-surface: #FFFFFF;
+  --color-background: #F4F4F1;
+  --color-border: #D8D6D0;
+  
+  --font-sans: 'Space Grotesk', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+@layer base {
+  :root {
+    --background: 60 14% 95%; /* #F4F4F1 */
+    --foreground: 204 29% 7%; /* #0D1317 */
+  }
+
+  body {
+    @apply bg-background text-secondary antialiased;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-sans);
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer utilities {
+  .dossier-panel {
+    @apply bg-surface border border-border rounded-sm shadow-none;
+  }
+  
+  .dossier-divider {
+    @apply border-t border-border w-full;
+  }
+
+  .btn-primary {
+    @apply px-6 py-3 bg-primary text-white rounded-none font-sans font-bold hover:bg-primary-dark transition-colors tracking-wide text-sm uppercase;
+  }
+
+  .btn-outline {
+    @apply px-6 py-3 bg-transparent text-secondary border border-secondary rounded-none font-sans font-bold hover:bg-secondary hover:text-white transition-colors tracking-wide text-sm uppercase;
+  }
+
+  .input-field {
+    @apply w-full p-4 rounded-none border border-border bg-background focus:outline-none focus:border-secondary focus:ring-0 transition-colors font-body;
+  }
+}

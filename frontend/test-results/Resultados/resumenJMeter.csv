@@ -1,0 +1,4 @@
+Etiqueta,# Muestras,Media,Mín,Máx,Desv. Estándar,% Error,Rendimiento,Kb/sec,Sent KB/sec,Media de Bytes
+POST /api/appointments,100,15,2,93,25.79,100.000%,110.98779,33.71,26.77,311.0
+GET /api/doctors,2000,2919,302,4105,1011.05,0.000%,50.33219,55.15,6.24,1122.0
+Total,2100,2781,2,4105,1164.47,4.762%,52.84880,55.91,6.85,1083.4

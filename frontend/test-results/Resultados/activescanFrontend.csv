@@ -1,0 +1,8 @@
+ID,Petición (Tiempo),Marca de tiempo Respuesta,Método,URL,Código,Razón,RTT,Tamaño de la Cabecera de Respuesta,Respuesta (Tamaño del cuerpo)
+111,Thu Jul 23 15:22:47 GMT-05:00 2026,Thu Jul 23 15:22:47 GMT-05:00 2026,GET,http://localhost:3000/5608059441226205675,404,Not Found,109,342,19188
+113,Thu Jul 23 15:22:47 GMT-05:00 2026,Thu Jul 23 15:22:47 GMT-05:00 2026,GET,http://localhost:3000/_next/1516502793359865713,404,Not Found,77,342,19198
+115,Thu Jul 23 15:22:47 GMT-05:00 2026,Thu Jul 23 15:22:47 GMT-05:00 2026,GET,http://localhost:3000/_next/static/4285907203112293974,404,Not Found,11,265,9
+117,Thu Jul 23 15:22:47 GMT-05:00 2026,Thu Jul 23 15:22:47 GMT-05:00 2026,GET,http://localhost:3000/_next/static/chunks/1167748375801688242,404,Not Found,10,265,9
+119,Thu Jul 23 15:22:47 GMT-05:00 2026,Thu Jul 23 15:22:47 GMT-05:00 2026,GET,http://localhost:3000/_next/static/chunks/pages/3096478570418586197,404,Not Found,10,265,9
+121,Thu Jul 23 15:22:47 GMT-05:00 2026,Thu Jul 23 15:22:47 GMT-05:00 2026,GET,http://localhost:3000/_next/static/media/3010093374228397702,404,Not Found,11,265,9
+123,Thu Jul 23 15:22:47 GMT-05:00 2026,Thu Jul 23 15:22:48 GMT-05:00 2026,POST,http://localhost:3000/login,404,Not Found,520,353,24
